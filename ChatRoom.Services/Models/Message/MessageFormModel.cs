@@ -1,11 +1,11 @@
-﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations;
 
 using static ChatRoom.Data.DataConstants;
 
-namespace ChatRoom.WebApp.Models.Message
+namespace ChatRoom.Services.Models.Message
 {
-	public class MessageFormModel
-	{
+    public class MessageFormModel
+    {
         public string CurrentUser { get; init; }
 
         [Required]
